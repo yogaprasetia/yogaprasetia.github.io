@@ -55,6 +55,56 @@ def mascot(pose, cls="mascot"):
             '</svg>')
 
 
+
+def scene(n):
+    """Adegan banner (vektor buatan sendiri, berbayang gradien): robot naik roket membawa karung berisi jumlah proyek."""
+    star = lambda x, y, r, c="s-star": (f'<path class="{c}" style="transform-origin:{x}px {y}px" fill="#f5b301" d="M{x} {y - r}Q{x} {y} {x + r} {y}Q{x} {y} {x} {y + r}Q{x} {y} {x - r} {y}Q{x} {y} {x} {y - r}Z"/>')
+    return ('<svg class="scene" viewBox="0 0 320 210" aria-hidden="true" focusable="false"><defs>'
+            '<linearGradient id="sc-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aaeff"/><stop offset=".5" stop-color="#2f6fed"/><stop offset="1" stop-color="#1b3fa8"/></linearGradient>'
+            '<linearGradient id="sc-belly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cfdcf5"/></linearGradient>'
+            '<radialGradient id="sc-or" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#ffc083"/><stop offset=".5" stop-color="#f28a2e"/><stop offset="1" stop-color="#cf5c18"/></radialGradient>'
+            '<linearGradient id="sc-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7d2a"/><stop offset="1" stop-color="#b94c12"/></linearGradient>'
+            '<linearGradient id="sc-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4541"/><stop offset="1" stop-color="#141210"/></linearGradient>'
+            '<radialGradient id="sc-sack" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#e6bb8c"/><stop offset=".55" stop-color="#bd8650"/><stop offset="1" stop-color="#8a5a30"/></radialGradient>'
+            '<linearGradient id="sc-flame" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#f5b301"/><stop offset="1" stop-color="#f2622e"/></linearGradient>'
+            '<radialGradient id="sc-hand" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff5e6"/><stop offset="1" stop-color="#f3c896"/></radialGradient>'
+            '</defs>'
+            '<path class="s-trail" d="M2 96C26 60 58 176 100 146" fill="none" stroke="#e3a968" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9"/>'
+            '<path class="s-trail" d="M288 122C304 104 306 78 296 58" fill="none" stroke="#e3a968" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9"/>'
+            '<ellipse class="s-shadow" cx="192" cy="198" rx="78" ry="6" fill="#9a4312" opacity=".16"/>'
+            + star(296, 40, 11) + star(66, 52, 8, "s-star s-late") + star(268, 178, 6, "s-star s-late") +
+            '<g class="s-ship">'
+            '<g class="s-puff" fill="#e9cfa9"><circle cx="46" cy="152" r="7"/><circle cx="30" cy="160" r="4.5"/><circle cx="56" cy="128" r="4"/></g>'
+            '<g class="s-flame"><path d="M104 128Q70 130 54 140Q70 150 104 152Z" fill="url(#sc-flame)"/><path d="M104 134Q86 135 76 140Q86 145 104 146Z" fill="#fff8d6"/></g>'
+            '<path d="M130 118L106 90Q101 112 116 128Z" fill="url(#sc-body)"/><path d="M130 162L104 190Q101 168 116 152Z" fill="url(#sc-body)"/>'
+            '<rect x="99" y="127" width="16" height="26" rx="6" fill="url(#sc-dark)"/>'
+            '<path d="M110 140C110 112 160 108 215 110C247 112 274 128 282 140C274 152 247 168 215 170C160 172 110 168 110 140Z" fill="url(#sc-blue)"/>'
+            '<path d="M116 152C150 173 236 173 270 149C240 160 160 162 116 152Z" fill="url(#sc-belly)"/>'
+            '<path d="M134 121C164 113 214 113 242 121" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".4"/>'
+            '<circle cx="244" cy="139" r="11.5" fill="url(#sc-dark)" stroke="#fff" stroke-width="3.5"/><path d="M238 135q4-5 9-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>'
+            '<g class="s-sack"><path d="M114 104C100 80 118 58 138 56C158 58 176 80 162 104C156 116 120 116 114 104Z" fill="url(#sc-sack)"/>'
+            '<path d="M129 58C124 46 132 41 138 46C144 41 152 46 147 58Z" fill="url(#sc-sack)"/><rect x="127" y="54" width="22" height="6" rx="3" fill="#6f4520"/>'
+            '<path d="M121 76q5-10 13-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35"/>'
+            '<text x="138" y="89" text-anchor="middle" font-size="19" font-weight="760" letter-spacing="-.8" fill="#3d2610">' + str(n) + '</text>'
+            '<text x="138" y="102" text-anchor="middle" font-size="10" font-weight="650" letter-spacing="-.2" fill="#3d2610">proyek</text></g>'
+            '<path d="M158 110Q153 140 158 171" fill="none" stroke="#c9965f" stroke-width="4.5" stroke-linecap="round"/><path d="M122 112Q117 140 122 169" fill="none" stroke="#c9965f" stroke-width="4.5" stroke-linecap="round"/>'
+            '<g class="s-rider">'
+            '<path class="s-scarf" d="M190 84Q172 76 158 84Q168 88 164 98Q178 92 192 94Z" fill="#2f6fed"/>'
+            '<path d="M208 108Q204 124 210 134" fill="none" stroke="url(#sc-body)" stroke-width="11" stroke-linecap="round"/><ellipse cx="212" cy="137" rx="8" ry="6" fill="url(#sc-hand)"/>'
+            '<rect x="188" y="78" width="38" height="36" rx="14" fill="url(#sc-body)"/>'
+            '<rect x="186" y="80" width="42" height="8" rx="4" fill="#2f6fed"/>'
+            '<g class="s-head"><g class="s-ant"><path d="M206 34V22" stroke="#1b1917" stroke-width="3" stroke-linecap="round"/><circle cx="206" cy="19" r="5" fill="url(#sc-or)"/></g>'
+            '<rect x="168" y="50" width="9" height="18" rx="4.5" fill="#cf5c18"/><rect x="235" y="50" width="9" height="18" rx="4.5" fill="#cf5c18"/>'
+            '<rect x="174" y="32" width="64" height="52" rx="19" fill="url(#sc-or)"/>'
+            '<rect x="183" y="37" width="24" height="5" rx="2.5" fill="#fff" opacity=".4"/>'
+            '<rect x="182" y="45" width="48" height="29" rx="12.5" fill="url(#sc-dark)"/>'
+            '<g class="s-eyes" fill="#fff"><circle cx="197" cy="58" r="3.8"/><circle cx="216" cy="58" r="3.8"/></g>'
+            '<circle cx="189" cy="66" r="2.4" fill="#f28a2e"/><circle cx="224" cy="66" r="2.4" fill="#f28a2e"/>'
+            '<path d="M203 65q3.5 3 7 0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g>'
+            '<path d="M218 92L240 106" fill="none" stroke="url(#sc-or)" stroke-width="10" stroke-linecap="round"/><circle cx="242" cy="107" r="6.5" fill="url(#sc-hand)"/>'
+            '</g></g></svg>')
+
+
 # Proyek unggulan di bagian atas: (repo, nama, ikon, keterangan kecil, versi, platform, uraian, [butir], tautan rilis)
 FEATURED = [
     ("mixer-pc", "Mixer PC", "device-desktop", "JavaScript · Electron", "v0.13.0", "Windows",
@@ -182,6 +232,8 @@ def rows(items):
     return "\n          ".join(out)
 
 
+n_open = sum(1 for p in PROJECTS if "gh" in p[6])
+n_rel = sum(1 for p in PROJECTS if p[6].get("rel"))
 count = {c: sum(1 for p in PROJECTS if c == "semua" or p[0] == c) for c, _, _ in CATS}
 tabs = "".join(f'<button type="button" role="tab" id="tab-{i}" aria-controls="panel-{i}" aria-selected="{str(i == 0).lower()}" data-repo="yogaprasetia/{f[0]}"'
                f'{"" if i == 0 else " tabindex=\"-1\""}>{ico(f[2])}<span>{e(f[1])}</span></button>' for i, f in enumerate(FEATURED))
@@ -225,6 +277,22 @@ page = f'''<!doctype html>
 </header>
 
 <main id="isi">
+  <section class="promo" aria-label="Ringkasan portofolio">
+    <div class="in">
+      {scene(len(PROJECTS))}
+      <div class="txt">
+        <p class="kick">{ico("brand-github")}<b>github.com/yogaprasetia</b><span>· portofolio</span></p>
+        <p class="big">Sudah membuat <span class="accent">{len(PROJECTS)} proyek</span><br><span class="blue">{n_rel} aplikasi</span> siap diunduh</p>
+        <p class="sub"><b>{count["rs"]}</b> untuk rumah sakit + <b>{n_open}</b> kode terbuka</p>
+      </div>
+      <div class="box">
+        <b>Kode terbuka di GitHub</b>
+        <div class="segs" aria-hidden="true">{"".join('<i class="on"></i>' if k < n_open else "<i></i>" for k in range(len(PROJECTS)))}</div>
+        <div class="lbl"><b>{n_open}/{len(PROJECTS)} proyek terbuka</b><span>{n_rel} siap unduh</span></div>
+        <a class="btn dark" href="#proyek">Lihat proyek</a>
+      </div>
+    </div>
+  </section>
   <section class="frame hero">
     <h1>Yoga Prasetia, <span class="accent">pengembang aplikasi</span></h1>
     <p class="summary">Staf IT di RSUD dr. Darsono Pacitan. Membuat aplikasi web, Android, dan desktop.</p>

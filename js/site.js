@@ -30,7 +30,9 @@
     if (cmd) cmd.textContent = "gh repo clone " + tabs[cur].dataset.repo;
     act();
     if (focus) tabs[cur].focus();
-    tabs[cur].scrollIntoView({ block: "nearest", inline: "nearest" });
+    /* gulir hanya baris tab; scrollIntoView ikut menggulir halaman */
+    const box = tabs[cur].parentElement, a = tabs[cur].offsetLeft - box.offsetLeft, b = a + tabs[cur].offsetWidth;
+    if (a < box.scrollLeft) box.scrollLeft = a - 8; else if (b > box.scrollLeft + box.clientWidth) box.scrollLeft = b - box.clientWidth + 8;
   };
   const ring = () => { if (!pause) return; pause.classList.remove("run"); void pause.offsetWidth; if (playing) pause.classList.add("run"); };
   const play = (on) => {
