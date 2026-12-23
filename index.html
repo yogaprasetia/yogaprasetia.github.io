@@ -1,571 +1,286 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
-    <link href="css/styles.css" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
-    <style>
-        .modal-lg {
-            max-width: 900px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoga Prasetia · Pengembang aplikasi web, Android, dan desktop</title>
+<meta name="description" content="Portofolio Yoga Prasetia, staf IT di RSUD dr. Darsono Pacitan. Proyek aplikasi web, Android, dan desktop.">
+<link rel="canonical" href="https://yogaprasetia.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yoga Prasetia · Pengembang aplikasi">
+<meta property="og:description" content="Portofolio Yoga Prasetia, staf IT di RSUD dr. Darsono Pacitan. Proyek aplikasi web, Android, dan desktop.">
+<meta property="og:url" content="https://yogaprasetia.github.io/">
+<meta name="theme-color" content="#fdfcfb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
+<a class="skip" href="#isi">Lewati ke konten</a>
+<a class="ribbon" href="https://play.google.com/store/apps/details?id=com.rsud.agiz" target="_blank" rel="noopener">
+  <b><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M6 9a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" /><path d="M12 15l3.4 5.89l1.598 -3.233l3.598 .232l-3.4 -5.889" /><path d="M6.802 12l-3.4 5.89l3.598 -.233l1.598 3.232l3.4 -5.889" /></svg>AGIZ Anak Pinter</b><span class="sep" aria-hidden="true"></span><span class="go">Juara 2 Pacitan Innovation Award 2024<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></span>
+</a>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#" aria-label="Yoga Prasetia, ke atas halaman"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yoga Prasetia</a>
+    <nav class="menu" id="menu" aria-label="Utama"><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#pendidikan">Pendidikan</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
+    <div class="side">
+      <a class="plain" href="https://github.com/yogaprasetia" target="_blank" rel="noopener" aria-label="GitHub Yoga Prasetia"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg><span>GitHub</span></a>
+      <a class="btn dark sm" href="https://docs.google.com/document/d/1dNmYxlTg-g4rdAADw9cgrmo4KBPkX_4NyYnZt5_p1X0/edit?usp=sharing" target="_blank" rel="noopener">Unduh CV</a>
+      <button type="button" class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 6l16 0" /><path d="M4 12l16 0" /><path d="M4 18l16 0" /></svg></button>
     </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
+  </div>
+</header>
 
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Yoga Prasetia</h1>
-            <br>
-            <a href="https://docs.google.com/document/d/1dNmYxlTg-g4rdAADw9cgrmo4KBPkX_4NyYnZt5_p1X0/edit?usp=sharing"
-                class="btn-rounded-white">Download CV/Resume</a>
-        </div>
-        <!-- End #lead-content -->
-
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
+<main id="isi">
+  <section class="frame hero">
+    <h1>Yoga Prasetia, <span class="accent">pengembang aplikasi</span></h1>
+    <p class="summary">Staf IT di RSUD dr. Darsono Pacitan. Membuat aplikasi web, Android, dan desktop.</p>
+    <div class="actions">
+      <a class="btn dark" href="#proyek">Lihat proyek<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a>
+      <a class="btn soft" href="#kontak">Hubungi saya</a>
     </div>
-    <!-- End #lead -->
+    <p class="note"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" /><path d="M7 20h10" /><path d="M9 16v4" /><path d="M15 16v4" /></svg>Mixer PC v0.13.0 <span class="badge">Windows</span> <a href="https://github.com/yogaprasetia/mixer-pc/releases/latest" target="_blank" rel="noopener">Unduh rilis terbaru<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></p>
 
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-            <div data-date="November 2021 – Now">
-                <h3>RSUD dr. Darsono Pacitan</h3>
-                <h4>Staff IT</h4>
-                <p>
-                    - Developing internal web and mobile application<br>
-                    - Maintain and develop Hospital Information System <br>
-                    - Troubleshooting and fixing IT problems <br>
-                </p>
-            </div>
-            <div data-date="January 2020 – February 2020">
-                <h3>Neurabot</h3>
-                <h4>Student Internship</h4>
-                <p>
-                    - Study Python and Django Framework <br>
-                    - Make an Final Project With Python and Django Framework <br>
-                </p>
-            </div>
+    <div class="sim">
+      <div class="bar">
+        <div class="tabs" role="tablist" aria-label="Proyek unggulan"><button type="button" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" data-repo="yogaprasetia/mixer-pc"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" /><path d="M7 20h10" /><path d="M9 16v4" /><path d="M15 16v4" /></svg><span>Mixer PC</span></button><button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" data-repo="yogaprasetia/mixer-live-android" tabindex="-1"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18.364 19.364a9 9 0 1 0 -12.728 0" /><path d="M15.536 16.536a5 5 0 1 0 -7.072 0" /><path d="M11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg><span>Mixer Live</span></button><button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" data-repo="yogaprasetia/simrs-go" tabindex="-1"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><span>SIMRS Go</span></button><button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" data-repo="yogaprasetia/layar-hp" tabindex="-1"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M21 12v3a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h9" /><path d="M7 20l10 0" /><path d="M9 16l0 4" /><path d="M15 16l0 4" /><path d="M17 4h4v4" /><path d="M16 9l5 -5" /></svg><span>Layar HP</span></button><button type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" data-repo="yogaprasetia/baca-pdf-android" tabindex="-1"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></svg><span>Baca PDF</span></button><button type="button" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" data-repo="yogaprasetia/fokus-cpns-android" tabindex="-1"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 7v5l3 3" /></svg><span>Fokus CPNS</span></button></div>
+        <button type="button" class="pause" hidden aria-label="Jeda pergantian otomatis">
+          <svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.9155" pathLength="100"/></svg>
+          <svg class="ico i-pause" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12" /><path d="M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12" /></svg><svg hidden class="ico i-play" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M7 4v16l13 -8l-13 -8" /></svg>
+        </button>
+      </div>
+      <div class="stage">
+        <div class="panel" id="panel-0" role="tabpanel" aria-labelledby="tab-0">
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/mixer-pc</div>
+            <p><b>Mixer PC</b>Mixer video ala OBS untuk Windows.</p>
+            <a class="link" href="https://github.com/yogaprasetia/mixer-pc" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v0.13.0</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Windows</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" /><path d="M7 20h10" /><path d="M9 16v4" /><path d="M15 16v4" /></svg><div><h3>Mixer PC</h3><small>JavaScript · Electron</small></div><span class="ok">✓ v0.13.0</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Streaming RTMP dan rekam</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Kamera virtual</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Kamera HP lewat Wi-Fi</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Papan skor</li></ul>
+            <div class="foot"><span>Rilis terbaru · Windows</span><a href="https://github.com/yogaprasetia/mixer-pc/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
+        </div><div class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/mixer-live-android</div>
+            <p><b>Mixer Live</b>Aplikasi Android untuk siaran langsung.</p>
+            <a class="link" href="https://github.com/yogaprasetia/mixer-live-android" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v1.5.0</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Android</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18.364 19.364a9 9 0 1 0 -12.728 0" /><path d="M15.536 16.536a5 5 0 1 0 -7.072 0" /><path d="M11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg><div><h3>Mixer Live</h3><small>Kotlin · Android</small></div><span class="ok">✓ v1.5.0</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Siaran ke YouTube, RTMP, dan SRT</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Pengaturan scene</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Sumber dari URL dan VDO.Ninja</li></ul>
+            <div class="foot"><span>Rilis terbaru · Android</span><a href="https://github.com/yogaprasetia/mixer-live-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
+        </div><div class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/simrs-go</div>
+            <p><b>SIMRS Go</b>SIMRS dan rekam medis elektronik berbasis Go.</p>
+            <a class="link" href="https://github.com/yogaprasetia/simrs-go" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v0.5.0</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Linux · Windows</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>SIMRS Go</h3><small>Go</small></div><span class="ok">✓ v0.5.0</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>SIMRS dan ERM dalam satu aplikasi</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Proses bisnis mirip SIMKES Khanza</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Biner untuk Linux dan Windows</li></ul>
+            <div class="foot"><span>Rilis terbaru · Linux · Windows</span><a href="https://github.com/yogaprasetia/simrs-go/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
+        </div><div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/layar-hp</div>
+            <p><b>Layar HP</b>Tampilkan dan kendalikan layar Android di PC.</p>
+            <a class="link" href="https://github.com/yogaprasetia/layar-hp" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v0.1.0</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Windows</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M21 12v3a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h9" /><path d="M7 20l10 0" /><path d="M9 16l0 4" /><path d="M15 16l0 4" /><path d="M17 4h4v4" /><path d="M16 9l5 -5" /></svg><div><h3>Layar HP</h3><small>JavaScript</small></div><span class="ok">✓ v0.1.0</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Terhubung lewat Wi-Fi</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Antarmuka grafis untuk scrcpy</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Versi portabel tanpa pemasangan</li></ul>
+            <div class="foot"><span>Rilis terbaru · Windows</span><a href="https://github.com/yogaprasetia/layar-hp/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
+        </div><div class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/baca-pdf-android</div>
+            <p><b>Baca PDF</b>Pembaca PDF untuk Android.</p>
+            <a class="link" href="https://github.com/yogaprasetia/baca-pdf-android" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v1.1.1</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Android</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></svg><div><h3>Baca PDF</h3><small>JavaScript · PDF.js</small></div><span class="ok">✓ v1.1.1</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Highlight dan catatan</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Mode slide</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Menyimpan halaman terakhir</li></ul>
+            <div class="foot"><span>Rilis terbaru · Android</span><a href="https://github.com/yogaprasetia/baca-pdf-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
+        </div><div class="panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+          <div class="ask">
+            <div class="repo"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>yogaprasetia/fokus-cpns-android</div>
+            <p><b>Fokus CPNS</b>Teman belajar persiapan SKD CPNS.</p>
+            <a class="link" href="https://github.com/yogaprasetia/fokus-cpns-android" target="_blank" rel="noopener">Lihat di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a>
+          </div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> v1.1.0</code><div class="node"><span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><code>Android</code></div>
+          <div class="sheet">
+            <div class="head"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 7v5l3 3" /></svg><div><h3>Fokus CPNS</h3><small>Kotlin · Android</small></div><span class="ok">✓ v1.1.0</span></div>
+            <ul><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Jadwal belajar dan alarm</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Pomodoro</li><li><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l5 5l10 -10" /></svg>Widget streak</li></ul>
+            <div class="foot"><span>Rilis terbaru · Android</span><a href="https://github.com/yogaprasetia/fokus-cpns-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a></div>
+          </div>
         </div>
+      </div>
     </div>
-    <!-- End #experience -->
+  </section>
 
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>Universitas Muhammadiyah Ponorogo</h3>
-            <span class="education-date">Jan 2017 - Oct 2021</span>
-            <h4>S1 Teknik Informatika</h4>
-            <p>
-                <li>
-                    Fundamental of PHP, Java OOP
-                </li>
-                <li>
-                    Intermet Of Things Using C++
-                </li>
-                <li>
-                    Networking With Cisco Packet Tracker
-                </li>
-            </p>
-        </div>
-        <!-- End .education-block -->
+  <div class="frame quick">
+    <div class="cmd">
+      <div class="line"><code class="mono" id="cmd-text">gh repo clone yogaprasetia/mixer-pc</code></div>
+      <div class="row"><span>Kode sumber ada di GitHub</span><button type="button" class="btn hot sm" id="copy"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg><span>Salin</span></button></div>
     </div>
-    <!-- End #education -->
+  </div>
 
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Sistem Informasi Inventaris Gudang IT</h3>
-                        <p>
-                            Dalam project ini saya mengembangkan sistem informasi untuk inventaris gudang yang ada di unit IT dengan bahasa pemrograman php dan framework laravel 8.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_1">View Project</button>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Sistem Informasi dan Manajemen Rumah Sakit (SIMRS RSUD dr. Darsono Pacitan)</h3>
-                        <p>
-                            Dalam project ini saya bertugas untuk memelihara sistem informasi dan manajemen rumah sakit, salah satunya adalah memperbaiki user manajemen dalam simrs.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_2">View Project</button>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Display Tempat Tidur Realtime RSUD dr. Darsono Pacitan</h3>
-                        <p>
-                            Dalam project ini saya mengembangkan display informasi tempat tidur rumah sakit secara realtime untuk menunjang kebutuhan pasien.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_3">View Project</button>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Display Panggilan Poli Realtime RSUD dr. Darsono Pacitan</h3>
-                        <p>
-                            Dalam project ini saya mengembangkan display panggilan poli rumah sakit secara realtime untuk menunjang kebutuhan pasien.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_4">View Project</button>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Aplikasi Pendapatan Rumah Sakit</h3>
-                        <p>
-                            Saya mengerjakan project pendapatan rumah sakit, aplikasi ini merupakan aplikasi pendapatan rumah sakit yang sudah ada sejak 2015 saya mengembangkan aplikasinya, menambahkan fitur-fitur baru dan memperbaiki bug yang ada.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_5">View Project</button>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Aplikasi AGIZ Anak Pinter</h3>
-                        <p>
-                            Saya mengerjakan project agiz anak pinter, yang merupakan aplikasi gizi rumah sakit, aplikasi ini mendapatkan juara 2 dalam lomba pacitan inovation award 2024.
-                        </p>
-                        <a href="https://play.google.com/store/apps/details?id=com.rsud.agiz" class="btn btn-primary btn-lg">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Sistem Informasi Umum dan Regulasi Rumah Sakit</h3>
-                        <p>
-                            Ini merupakan project sistem informasi umum dan regulasi yang berisi informasi terkait perjalanan dinas, diklat, surat sk, mou dan lain sebagainya.
-                        </p>
-                        <button type="button" class="btn btn-primary btn-lg" data-toggle="modal"
-                            data-target="#modal_6">View Project</button>
-                    </div>
-                </div>
-
-                <!-- Modal 1 -->
-                <div class="modal fade" id="modal_1" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 1</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto1" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto1" data-slide-to="0" class="active"></li>
-                                        <li data-target="#carousel-porto1" data-slide-to="1"></li>
-                                        <li data-target="#carousel-porto1" data-slide-to="2"></li>
-                                        <li data-target="#carousel-porto1" data-slide-to="3"></li>
-                                        <li data-target="#carousel-porto1" data-slide-to="4"></li>
-                                        <li data-target="#carousel-porto1" data-slide-to="5"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_1/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_1/2.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_1/3.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_1/4.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_1/5.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_1/6.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto1" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto1" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 1 End -->
-
-                <!-- Modal 2 -->
-                <div class="modal fade" id="modal_2" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 2</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto2" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto2" data-slide-to="0" class="active"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_2/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto2" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto2" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 2 End -->
-
-                <!-- Modal 3 -->
-                <div class="modal fade" id="modal_3" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 3</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto3" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto3" data-slide-to="0" class="active"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_3/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto3" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto3" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 3 End -->
-
-                <!-- Modal 4 -->
-                <div class="modal fade" id="modal_4" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 4</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto3" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto4" data-slide-to="0" class="active"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_4/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                        <div class="item">
-                                            <img src="images/porto_4/2.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto4" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto4" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 4 End -->
-
-                <!-- Modal 5 -->
-                <div class="modal fade" id="modal_5" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 5</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto3" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto4" data-slide-to="0" class="active"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_5/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto5" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto5" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 5 End -->
-
-                <!-- Modal 6 -->
-                <div class="modal fade" id="modal_6" role="dialog">
-                    <div class="modal-dialog modal-lg">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal">&times;</button>
-                                <h4 class="modal-title">Portofolio 6</h4>
-                            </div>
-                            <div class="modal-body">
-                                <div id="carousel-porto3" class="carousel slide" data-ride="carousel">
-                                    <ol class="carousel-indicators">
-                                        <li data-target="#carousel-porto4" data-slide-to="0" class="active"></li>
-                                    </ol>
-                                    <div class="carousel-inner" role="listbox">
-                                        <div class="item active">
-                                            <img src="images/porto_6/1.png">
-                                            <div class="carousel-caption"></div>
-                                        </div>
-                                    </div>
-                                    <a class="left carousel-control" href="#carousel-porto6" role="button"
-                                        data-slide="prev">
-                                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-                                        <span class="sr-only">Previous</span>
-                                    </a>
-                                    <a class="right carousel-control" href="#carousel-porto6" role="button"
-                                        data-slide="next">
-                                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-                                        <span class="sr-only">Next</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="modal-footer">
-                                <form class="form-inline">
-                                    <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Modal 6 End -->
-
-            </div>
-        </div>
+  <section class="frame columns" id="proyek">
+    <div class="lead stick">
+      <h2>Jelajahi proyek</h2>
+      <p>7 aplikasi untuk RSUD dr. Darsono Pacitan dan 11 proyek terbuka di GitHub. Pilih kategori untuk menyaring.</p>
+      <a class="btn hot" href="https://github.com/yogaprasetia?tab=repositories" target="_blank" rel="noopener">Lihat semua di GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></a>
+      <div class="cats" role="group" aria-label="Kategori proyek"><button type="button" data-cat="semua" aria-pressed="true"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /><path d="M14 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /><path d="M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /><path d="M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /></svg>Semua proyek<span class="n">18</span></button><button type="button" data-cat="rs" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg>Rumah sakit<span class="n">7</span></button><button type="button" data-cat="android" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 10l0 6" /><path d="M20 10l0 6" /><path d="M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1 10 0" /><path d="M8 3l1 2" /><path d="M16 3l-1 2" /><path d="M9 18l0 3" /><path d="M15 18l0 3" /></svg>Android<span class="n">3</span></button><button type="button" data-cat="desktop" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" /><path d="M7 20h10" /><path d="M9 16v4" /><path d="M15 16v4" /></svg>Desktop<span class="n">2</span></button><button type="button" data-cat="web" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg>Web dan alat<span class="n">6</span></button></div>
     </div>
-    <!-- End #projects -->
-
-    <!-- Start #skills -->
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <ul>
-            <li>PHP</li>
-            <li>MySQL</li>
-            <li>Javascript</li>
-            <li>JQuery</li>
-            <li>Node JS</li>
-            <li>Laravel</li>
-            <li>Codeigniter</li>
-            <li>Flutter</li>
-        </ul>
+    <div class="cards">
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1" /><path d="M8 15a6 6 0 1 0 12 0v-3" /><path d="M11 3v2" /><path d="M6 3v2" /><path d="M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></svg><div><h3>AGIZ Anak Pinter</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Aplikasi gizi rumah sakit.</p><span class="prize"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M6 9a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" /><path d="M12 15l3.4 5.89l1.598 -3.233l3.598 .232l-3.4 -5.889" /><path d="M6.802 12l-3.4 5.89l3.598 -.233l1.598 3.232l3.4 -5.889" /></svg>Juara 2 Pacitan Innovation Award 2024</span>
+            <div class="ft"><ul class="chips"><li>Android</li></ul><div class="act"><a class="link" href="https://play.google.com/store/apps/details?id=com.rsud.agiz" target="_blank" rel="noopener">Buka di Play Store<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>SIMRS RSUD dr. Darsono Pacitan</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Memelihara sistem informasi dan manajemen rumah sakit, salah satunya memperbaiki manajemen pengguna.</p>
+            <div class="ft"><ul class="chips"><li>SIMRS</li></ul><div class="act"><button type="button" class="link" data-shots="images/proyek/simrs-1.webp" data-name="SIMRS RSUD dr. Darsono Pacitan"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 8h.01" /><path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" /><path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" /></svg>Lihat tangkapan layar</button></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>Display Tempat Tidur Realtime</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Layar informasi ketersediaan tempat tidur rumah sakit secara realtime untuk pasien.</p>
+            <div class="ft"><ul class="chips"><li>Realtime</li></ul><div class="act"><button type="button" class="link" data-shots="images/proyek/tempat-tidur-1.webp" data-name="Display Tempat Tidur Realtime"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 8h.01" /><path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" /><path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" /></svg>Lihat tangkapan layar</button></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>Display Panggilan Poli Realtime</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Layar panggilan antrean poli rumah sakit secara realtime untuk pasien.</p>
+            <div class="ft"><ul class="chips"><li>Realtime</li></ul><div class="act"><button type="button" class="link" data-shots="images/proyek/panggilan-poli-1.webp,images/proyek/panggilan-poli-2.webp" data-name="Display Panggilan Poli Realtime"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 8h.01" /><path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" /><path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" /></svg>Lihat tangkapan layar</button></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>Sistem Informasi Inventaris Gudang IT</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Sistem informasi inventaris gudang di unit IT.</p>
+            <div class="ft"><ul class="chips"><li>PHP</li><li>Laravel 8</li></ul><div class="act"><button type="button" class="link" data-shots="images/proyek/inventaris-1.webp,images/proyek/inventaris-2.webp,images/proyek/inventaris-3.webp,images/proyek/inventaris-4.webp,images/proyek/inventaris-5.webp,images/proyek/inventaris-6.webp" data-name="Sistem Informasi Inventaris Gudang IT"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 8h.01" /><path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" /><path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" /></svg>Lihat tangkapan layar</button></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>Aplikasi Pendapatan Rumah Sakit</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Aplikasi pendapatan rumah sakit yang dipakai sejak 2015. Saya menambahkan fitur baru dan memperbaiki bug.</p>
+            <div class="ft"><ul class="chips"><li>Pemeliharaan</li></ul><div class="act"></div></div>
+          </article>
+          <article class="card" data-cat="rs">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>Sistem Informasi Umum dan Regulasi</h3><span class="kind">RSUD dr. Darsono Pacitan</span></div></div>
+            <p>Informasi perjalanan dinas, diklat, surat SK, MoU, dan dokumen lain.</p>
+            <div class="ft"><ul class="chips"><li>Web</li></ul><div class="act"><button type="button" class="link" data-shots="images/proyek/umum-regulasi-1.webp" data-name="Sistem Informasi Umum dan Regulasi"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 8h.01" /><path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" /><path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" /></svg>Lihat tangkapan layar</button></div></div>
+          </article>
+          <article class="card" data-cat="desktop">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" /><path d="M7 20h10" /><path d="M9 16v4" /><path d="M15 16v4" /></svg><div><h3>Mixer PC</h3><span class="kind">Windows · v0.13.0</span></div></div>
+            <p>Mixer video ala OBS: streaming RTMP, rekam, kamera virtual, kamera HP lewat Wi-Fi, dan papan skor.</p>
+            <div class="ft"><ul class="chips"><li>JavaScript</li><li>Electron</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/mixer-pc/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/mixer-pc" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="android">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18.364 19.364a9 9 0 1 0 -12.728 0" /><path d="M15.536 16.536a5 5 0 1 0 -7.072 0" /><path d="M11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg><div><h3>Mixer Live</h3><span class="kind">Android · v1.5.0</span></div></div>
+            <p>Siaran langsung ke YouTube, RTMP, atau SRT dengan scene, sumber URL, dan VDO.Ninja.</p>
+            <div class="ft"><ul class="chips"><li>Kotlin</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/mixer-live-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/mixer-live-android" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 21l18 0" /><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" /><path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" /><path d="M10 9l4 0" /><path d="M12 7l0 4" /></svg><div><h3>SIMRS Go</h3><span class="kind">Linux dan Windows · v0.5.0</span></div></div>
+            <p>SIMRS dan rekam medis elektronik berbasis Go dengan proses bisnis mirip SIMKES Khanza.</p>
+            <div class="ft"><ul class="chips"><li>Go</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/simrs-go/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/simrs-go" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="desktop">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M21 12v3a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h9" /><path d="M7 20l10 0" /><path d="M9 16l0 4" /><path d="M15 16l0 4" /><path d="M17 4h4v4" /><path d="M16 9l5 -5" /></svg><div><h3>Layar HP</h3><span class="kind">Windows · v0.1.0</span></div></div>
+            <p>Menampilkan dan mengendalikan layar Android di PC lewat Wi-Fi. Antarmuka grafis untuk scrcpy.</p>
+            <div class="ft"><ul class="chips"><li>JavaScript</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/layar-hp/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/layar-hp" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="android">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></svg><div><h3>Baca PDF</h3><span class="kind">Android · v1.1.1</span></div></div>
+            <p>Pembaca PDF dengan highlight, catatan, mode slide, dan penyimpanan halaman terakhir.</p>
+            <div class="ft"><ul class="chips"><li>JavaScript</li><li>PDF.js</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/baca-pdf-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/baca-pdf-android" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="android">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 7v5l3 3" /></svg><div><h3>Fokus CPNS</h3><span class="kind">Android · v1.1.0</span></div></div>
+            <p>Jadwal belajar, Pomodoro, alarm, dan widget streak untuk persiapan SKD CPNS 2027.</p>
+            <div class="ft"><ul class="chips"><li>Kotlin</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/fokus-cpns-android/releases/latest" target="_blank" rel="noopener">Unduh<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/fokus-cpns-android" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg><div><h3>SKD Ekstraktor</h3><span class="kind">Berjalan di browser</span></div></div>
+            <p>Mengekstrak nilai SKD CPNS dari PDF BKN ke Excel atau CSV.</p>
+            <div class="ft"><ul class="chips"><li>JavaScript</li></ul><div class="act"><a class="link" href="https://yogaprasetia.github.io/skd-ekstraktor/" target="_blank" rel="noopener">Buka aplikasi<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/skd-ekstraktor" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg><div><h3>Aduan Warga</h3><span class="kind">Contoh web layanan publik</span></div></div>
+            <p>Web layanan publik sederhana yang mengikuti INA Digital Design System (IDDS).</p>
+            <div class="ft"><ul class="chips"><li>JavaScript</li><li>IDDS</li></ul><div class="act"><a class="link" href="https://yogaprasetia.github.io/aduan-warga-idds/" target="_blank" rel="noopener">Buka aplikasi<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a class="link" href="https://github.com/yogaprasetia/aduan-warga-idds" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" /></svg><div><h3>Prakom Quiz</h3><span class="kind">Bot Telegram</span></div></div>
+            <p>Kuis Telegram untuk latihan Pranata Komputer Ahli.</p>
+            <div class="ft"><ul class="chips"><li>Python</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/prakom-quiz" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" /></svg><div><h3>QR Drive</h3><span class="kind">Alat</span></div></div>
+            <p>Generator lembar QR cara penggunaan.</p>
+            <div class="ft"><ul class="chips"><li>Python</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/qr-drive" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+          <article class="card" data-cat="web">
+            <div class="hd"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg><div><h3>Lirik TV</h3><span class="kind">Web</span></div></div>
+            <p>Tampilan lirik atau teks besar untuk TV.</p>
+            <div class="ft"><ul class="chips"><li>HTML</li></ul><div class="act"><a class="link" href="https://github.com/yogaprasetia/lirik-tv" target="_blank" rel="noopener">GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+          </article>
+      <p class="empty" hidden>Belum ada proyek di kategori ini.</p>
     </div>
-    <!-- End #skills -->
+  </section>
 
-    <!-- Start #contact -->
-    <div style="color: #fff;" id="contact">
-        <div id="contact-form">
-            <h1>My Contact :</h1>
-            <p>yogapraseetia@gmail.com</p>
-        </div>
+  <section class="frame columns" id="pengalaman">
+    <div class="lead"><h2>Pengalaman</h2><p>Sejak 2021 bekerja di unit IT rumah sakit daerah.</p></div>
+    <div class="rows">
+          <div><h3>RSUD dr. Darsono Pacitan</h3><div class="meta"><b>Staf IT</b><span>November 2021 – sekarang</span></div><ul class="pts"><li>Mengembangkan aplikasi web dan mobile internal</li><li>Memelihara dan mengembangkan Sistem Informasi Rumah Sakit</li><li>Menangani dan memperbaiki masalah TI</li></ul></div>
+          <div><h3>Neurabot</h3><div class="meta"><b>Magang mahasiswa</b><span>Januari 2020 – Februari 2020</span></div><ul class="pts"><li>Mempelajari Python dan framework Django</li><li>Membuat proyek akhir dengan Python dan Django</li></ul></div>
     </div>
-    <!-- End #contact -->
+  </section>
 
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/yogaprasetia" target="_blank"><i class="fa fa-github"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://stackoverflow.com/users/13885277/yoga-prasetia" target="_blank"><i
-                                    class="fa fa-stack-overflow" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://linkedin.com/in/yogaprasetia" target="_blank"><i class="fa fa-linkedin"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/yogaxx" target="_blank"><i class="fa fa-facebook"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/yogaprz" target="_blank"><i class="fa fa-twitter"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
+  <section class="frame columns" id="pendidikan">
+    <div class="lead"><h2>Pendidikan</h2></div>
+    <div class="rows">
+          <div><h3>Universitas Muhammadiyah Ponorogo</h3><div class="meta"><b>S1 Teknik Informatika</b><span>Januari 2017 – Oktober 2021</span></div><ul class="pts"><li>Dasar PHP dan Java OOP</li><li>Internet of Things dengan C++</li><li>Jaringan dengan Cisco Packet Tracer</li></ul></div>
+    </div>
+  </section>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <section class="frame columns" id="keahlian">
+    <div class="lead"><h2>Keahlian</h2></div>
+    <div class="rows"><div><ul class="chips big"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>jQuery</li><li>Node.js</li><li>Laravel</li><li>CodeIgniter</li><li>Flutter</li></ul></div></div>
+  </section>
+
+  <section class="frame columns" id="kontak">
+    <div class="lead"><h2>Kontak</h2><p>Kirim email untuk pertanyaan atau tawaran kerja sama.</p>
+      <a class="btn dark" href="mailto:yogapraseetia@gmail.com"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></svg>Kirim email</a></div>
+    <div class="rows">
+      <div><h3>Email</h3><p><a class="mail" href="mailto:yogapraseetia@gmail.com">yogapraseetia@gmail.com</a></p></div>
+      <div><h3>Media sosial</h3><div class="social"><a href="https://github.com/yogaprasetia" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></svg>GitHub<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a href="https://linkedin.com/in/yogaprasetia" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></svg>LinkedIn<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a href="https://stackoverflow.com/users/13885277/yoga-prasetia" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-1" /><path d="M8 16h8" /><path d="M8.322 12.582l7.956 .836" /><path d="M8.787 9.168l7.826 1.664" /><path d="M10.096 5.764l7.608 2.472" /></svg>Stack Overflow<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a href="https://www.facebook.com/yogaxx" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" /></svg>Facebook<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a><a href="https://twitter.com/yogaprz" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 4l11.733 16h4.267l-11.733 -16l-4.267 0" /><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" /></svg>X (Twitter)<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div></div>
+      <div><h3>CV</h3><p>Riwayat lengkap tersedia di Google Docs.</p><a class="link" href="https://docs.google.com/document/d/1dNmYxlTg-g4rdAADw9cgrmo4KBPkX_4NyYnZt5_p1X0/edit?usp=sharing" target="_blank" rel="noopener">Buka CV<svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></svg></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="end">
+  <div class="in">
+    <a class="brand" href="#"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/><path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Yoga Prasetia</a>
+    <span>© 2026 Yoga Prasetia</span>
+    <nav aria-label="Kaki halaman"><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#pendidikan">Pendidikan</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
+  </div>
+</footer>
+
+<dialog class="shots" aria-label="Tangkapan layar proyek">
+  <div class="hd"><h3></h3><span class="count"></span><button type="button" class="round close" aria-label="Tutup"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg></button></div>
+  <div class="view"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="900"></div>
+  <div class="nav"><button type="button" class="round prev" aria-label="Gambar sebelumnya"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 6l-6 6l6 6" /></svg></button><button type="button" class="round next" aria-label="Gambar berikutnya"><svg class="ico" aria-hidden="true" focusable="false"xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linecap="round"stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 6l6 6l-6 6" /></svg></button></div>
+</dialog>
+<script src="js/site.js" defer></script>
 </body>
-
 </html>
