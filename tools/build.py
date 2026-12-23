@@ -22,6 +22,39 @@ def ico(name, cls="ico"):
 MARK = ('<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#f28a2e"/>'
         '<path d="M9.5 9l6.5 8.2L22.5 9M16 17.2V24" fill="none" stroke="#1b1917" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
+
+def mascot(pose, cls="mascot"):
+    """Maskot robot buatan sendiri (vektor). Pose: kerja, sukses, halo; diatur lewat data-pose dan css/site.css."""
+    return ('<svg class="' + cls + '" data-pose="' + pose + '" viewBox="-8 0 256 216" aria-hidden="true" focusable="false">'
+            '<ellipse cx="120" cy="207" rx="80" ry="7" fill="#1b1917" opacity=".08"/>'
+            '<g class="m-bot">'
+            '<g class="m-head">'
+            '<g class="m-ant"><path d="M120 40V18" stroke="#1b1917" stroke-width="4" stroke-linecap="round"/><circle cx="120" cy="14" r="7.5" fill="#f28a2e"/></g>'
+            '<rect x="42" y="74" width="16" height="30" rx="8" fill="#d8641c"/><rect x="182" y="74" width="16" height="30" rx="8" fill="#d8641c"/>'
+            '<rect x="54" y="36" width="132" height="102" rx="36" fill="#f28a2e"/>'
+            '<rect x="70" y="45" width="46" height="9" rx="4.5" fill="#fff" opacity=".28"/>'
+            '<rect x="70" y="60" width="100" height="58" rx="25" fill="#1b1917"/>'
+            '<g class="m-eyes pose on-kerja on-halo" fill="#fff"><circle cx="100" cy="88" r="7.5"/><circle cx="140" cy="88" r="7.5"/></g>'
+            '<g class="pose on-sukses" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"><path d="M91 91q9-11 18 0"/><path d="M131 91q9-11 18 0"/></g>'
+            '<circle cx="84" cy="103" r="4.5" fill="#f28a2e"/><circle cx="156" cy="103" r="4.5" fill="#f28a2e"/>'
+            '<path d="M113 102q7 6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'
+            '</g>'
+            '<rect x="106" y="132" width="28" height="12" fill="#9a4312"/>'
+            '<rect x="76" y="138" width="88" height="60" rx="24" fill="#d8641c"/>'
+            '<g class="m-hand-l"><path d="M84 154L66 176" stroke="#f28a2e" stroke-width="15" stroke-linecap="round"/><circle cx="65" cy="179" r="9.5" fill="#ffe1bf"/></g>'
+            '<g class="m-hand-r pose on-kerja"><path d="M156 154L174 176" stroke="#f28a2e" stroke-width="15" stroke-linecap="round"/><circle cx="175" cy="179" r="9.5" fill="#ffe1bf"/></g>'
+            '<rect x="68" y="162" width="104" height="38" rx="7" fill="#2a2725"/>'
+            '<path d="M112 173l8 8 8-8M120 181v9" fill="none" stroke="#f28a2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
+            '<rect x="54" y="198" width="132" height="8" rx="4" fill="#45403c"/>'
+            '<g class="m-arm-up pose on-sukses on-halo"><path d="M158 152L190 124" stroke="#f28a2e" stroke-width="15" stroke-linecap="round"/><circle cx="193" cy="120" r="9.5" fill="#ffe1bf"/></g>'
+            '<g class="m-badge pose on-sukses"><circle cx="202" cy="108" r="21" fill="#2f9e5b" stroke="#fffefe" stroke-width="4"/><path d="M193 108l6 7 12-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>'
+            '</g>'
+            '<g class="m-spark pose on-sukses" fill="none" stroke="#f5b301" stroke-width="4" stroke-linecap="round"><path d="M216 76l-1-10"/><path d="M226 80l6-8"/><path d="M233 92l9-3"/></g>'
+            '<g class="pose on-kerja" fill="none" stroke="#f5b301" stroke-width="4" stroke-linecap="round"><g class="m-tap-l"><path d="M48 168l-8-4"/><path d="M49 180l-9 2"/></g><g class="m-tap-r"><path d="M192 168l8-4"/><path d="M191 180l9 2"/></g></g>'
+            '<g class="m-spark pose on-halo" fill="none" stroke="#f5b301" stroke-width="4" stroke-linecap="round"><path d="M208 98l-1-10"/><path d="M218 104l7-7"/><path d="M222 116l9-2"/></g>'
+            '</svg>')
+
+
 # Proyek unggulan di bagian atas: (repo, nama, ikon, keterangan kecil, versi, platform, uraian, [butir], tautan rilis)
 FEATURED = [
     ("mixer-pc", "Mixer PC", "device-desktop", "JavaScript · Electron", "v0.13.0", "Windows",
@@ -110,7 +143,7 @@ def panel(i, f):
             <p><b>{e(name)}</b>{e(desc)}</p>
             {ext(GH + repo, "Lihat di GitHub")}
           </div>
-          <div class="wire" aria-hidden="true"><code><b>RILIS</b> {e(ver)}</code><div class="node"><span>{MARK}</span></div><code>{e(plat)}</code></div>
+          <div class="wire" aria-hidden="true"><code><b>RILIS</b> {e(ver)}</code><div class="seat"></div><code>{e(plat)}</code></div>
           <div class="sheet">
             <div class="head">{ico(icon)}<div><h3>{e(name)}</h3><small>{e(sub)}</small></div><span class="ok">✓ {e(ver)}</span></div>
             <ul>{rows}</ul>
@@ -210,6 +243,7 @@ page = f'''<!doctype html>
         </button>
       </div>
       <div class="stage">
+        {mascot("kerja", "mascot main")}
         {"".join(panel(i, f) for i, f in enumerate(FEATURED))}
       </div>
     </div>
@@ -256,7 +290,8 @@ page = f'''<!doctype html>
 
   <section class="frame columns" id="kontak">
     <div class="lead"><h2>Kontak</h2><p>Kirim email untuk pertanyaan atau tawaran kerja sama.</p>
-      <a class="btn dark" href="mailto:{EMAIL}">{ico("mail")}Kirim email</a></div>
+      <a class="btn dark" href="mailto:{EMAIL}">{ico("mail")}Kirim email</a>
+      {mascot("halo", "mascot wave")}</div>
     <div class="rows">
       <div><h3>Email</h3><p><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div>
       <div><h3>Media sosial</h3><div class="social">{social}</div></div>

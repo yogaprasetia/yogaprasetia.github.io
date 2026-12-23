@@ -14,13 +14,21 @@
   /* peraga proyek unggulan */
   const tabs = $$(".tabs [role=tab]"), panels = $$(".panel"), pause = $(".pause"), cmd = $("#cmd-text");
   const DUR = 6000;
-  let cur = 0, timer = null, playing = false;
+  let cur = 0, timer = null, playing = false, poseT = null;
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const bot = $(".mascot.main");
+  /* maskot: mengetik dulu, lalu pose selesai */
+  const act = () => {
+    if (!bot) return; clearTimeout(poseT);
+    if (still) { bot.dataset.pose = "sukses"; return; }
+    bot.dataset.pose = "kerja"; poseT = setTimeout(() => { bot.dataset.pose = "sukses"; }, 2400);
+  };
   const show = (i, focus) => {
     cur = (i + tabs.length) % tabs.length;
     tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === cur)); t.tabIndex = k === cur ? 0 : -1; });
     panels.forEach((p, k) => { p.hidden = k !== cur; });
     if (cmd) cmd.textContent = "gh repo clone " + tabs[cur].dataset.repo;
+    act();
     if (focus) tabs[cur].focus();
     tabs[cur].scrollIntoView({ block: "nearest", inline: "nearest" });
   };

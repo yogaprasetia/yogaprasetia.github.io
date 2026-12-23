@@ -107,9 +107,36 @@ ul, ol { padding: 0; list-style: none; }
 .wire::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed var(--line); }
 .wire code { position: relative; font-family: var(--mono); font-size: .82rem; color: var(--muted); background: var(--paper); padding: .1rem .5rem; border-radius: 8px; }
 .wire code b { color: var(--burnt); font-weight: 600; }
-.node { position: relative; width: 7.4rem; height: 7.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--paper); box-shadow: inset 0 0 0 3px var(--ok), 0 0 0 9px var(--paper), 0 0 0 10px var(--line); }
-.node span { width: 4.4rem; height: 4.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--card); box-shadow: 0 0 0 1px var(--line), 0 4px 14px rgba(27, 25, 23, .08); }
-.node svg { width: 2.2rem; height: 2.2rem; }
+.seat { width: 11rem; height: 9.4rem; }
+
+/* maskot */
+.mascot { display: block; width: 11rem; height: auto; overflow: visible; pointer-events: none; }
+.stage .mascot.main { position: absolute; left: 50%; top: 50%; margin: -4.64rem 0 0 -5.5rem; z-index: 1; }
+.mascot.wave { width: 9.5rem; margin-top: 2.2rem; }
+.mascot .pose { opacity: 0; transition: opacity .15s; }
+.mascot[data-pose="kerja"] .on-kerja, .mascot[data-pose="sukses"] .on-sukses, .mascot[data-pose="halo"] .on-halo { opacity: 1; }
+.m-head { transform-origin: 120px 138px; animation: m-tilt 5s ease-in-out infinite; }
+.m-ant { transform-origin: 120px 40px; animation: m-ant 2.4s ease-in-out infinite; }
+.m-eyes { transform-origin: 120px 88px; animation: m-blink 4.2s infinite; }
+[data-pose="kerja"] .m-hand-l { animation: m-type .3s ease-in-out infinite alternate; }
+[data-pose="kerja"] .m-hand-r { animation: m-type .3s ease-in-out -.15s infinite alternate; }
+[data-pose="kerja"] .m-tap-l { animation: m-tap .6s steps(1) infinite; }
+[data-pose="kerja"] .m-tap-r { animation: m-tap .6s steps(1) -.3s infinite; }
+[data-pose="sukses"] .m-bot { animation: m-hop .45s cubic-bezier(.3, 1.4, .5, 1); }
+[data-pose="sukses"] .m-badge { transform-origin: 202px 108px; animation: m-pop .45s cubic-bezier(.3, 1.6, .5, 1) backwards; }
+[data-pose="sukses"] .m-spark, [data-pose="halo"] .m-spark { animation: m-spark 1.2s ease-in-out infinite; }
+[data-pose="sukses"] .m-spark { transform-origin: 212px 96px; }
+[data-pose="halo"] .m-spark { transform-origin: 200px 116px; }
+[data-pose="halo"] .m-arm-up { transform-origin: 158px 152px; animation: m-wave .7s ease-in-out infinite alternate; }
+@keyframes m-tilt { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes m-ant { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(9deg); } }
+@keyframes m-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes m-type { to { transform: translateY(4px); } }
+@keyframes m-tap { 0% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes m-hop { 0% { transform: translateY(0); } 40% { transform: translateY(-9px); } 100% { transform: translateY(0); } }
+@keyframes m-pop { 0% { transform: scale(.3); } }
+@keyframes m-spark { 0%, 100% { transform: scale(.75); } 50% { transform: scale(1.1); } }
+@keyframes m-wave { 0% { transform: rotate(-10deg); } 100% { transform: rotate(16deg); } }
 .sheet { background: var(--card); border-radius: 20px; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(27, 25, 23, .07); padding: 1.25rem 1.25rem 1.1rem; }
 .sheet .head { display: flex; align-items: flex-start; gap: .75rem; }
 .sheet .head .ico { width: 2rem; height: 2rem; color: var(--deep); }
@@ -202,7 +229,8 @@ dialog.shots::backdrop { background: rgba(27, 25, 23, .55); }
   .columns { padding-left: 1rem; padding-right: 1rem; gap: 2.5rem 3rem; }
   .stage { padding-left: 1rem; padding-right: 1rem; }
   .panel { grid-template-columns: minmax(0, 1fr) 9rem minmax(0, 1fr); }
-  .node { width: 6rem; height: 6rem; } .node span { width: 3.6rem; height: 3.6rem; }
+  .seat { width: 8.6rem; height: 7.4rem; }
+  .stage .mascot.main { width: 8.6rem; margin: -3.63rem 0 0 -4.3rem; }
 }
 @media (max-width: 860px) {
   .menu { display: none; position: absolute; left: 0; right: 0; top: var(--bar); flex-direction: column; gap: 0; padding: .5rem 1rem 1rem; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 14px 24px rgba(27, 25, 23, .08); }
@@ -230,6 +258,8 @@ dialog.shots::backdrop { background: rgba(27, 25, 23, .55); }
   .stage { padding: 1.4rem 0 1rem; -webkit-mask-image: none; mask-image: none; background: none; }
   .panel { grid-template-columns: 1fr; gap: 1.2rem; }
   .wire { display: none; }
+  .stage .mascot.main { position: static; width: 8.5rem; margin: 0 auto .9rem; }
+  .mascot.wave { width: 8rem; margin-top: 1.6rem; }
   .panel .ask p b { font-size: 1.7rem; }
   .ribbon { font-size: .88rem; gap: .55rem; }
   .ribbon b { white-space: nowrap; }
